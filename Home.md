@@ -6,6 +6,8 @@ Client Meeting Minutes: https://docs.google.com/document/d/16TZ4wxbd6Z88G0miKJlS
 
 Research Document: https://docs.google.com/document/d/1yGWFrp3b9YF1n4QsmKvyo5Q-tCr_2mW3O2iexAq0RUw/edit
 
+Updated SOW: https://docs.google.com/document/d/18Bg4m_49pzvubjc4lTsElpZ1yiJiiCSArcimqQww8Wo/edit?usp=sharing
+
 GitFlow tutorial: https://www.atlassian.com/git/tutorials/comparing-workflows
 
 Link to a good example of wiki: https://github.com/lockefox/EVE-Prosper/wiki
