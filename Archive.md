@@ -2,5 +2,8 @@ This page has been developed to archive out of date versions of documentation an
 
 **Documentation**
 
+SOW_ITP2 (pending approval): https://docs.google.com/document/d/1VJ_-9aksYGws13c2ZUsI2qJrrF0c7D__EsKhEXQWEWk/edit?usp=sharing
 
 **Miscellaneous Links**
+
+Questions for Client: https://docs.google.com/document/d/1jH-B1CRuFx6LQWTRE_Twi_iHFRdpWG1B5RSrjGZnI0M/edit?usp=sharing
