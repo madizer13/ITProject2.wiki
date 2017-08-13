@@ -1,3 +1,4 @@
+[[/Images/wiki.PNG|ALT TEXT]]
 Welcome to the ITProject2 wiki!
 
 **Minutes**
