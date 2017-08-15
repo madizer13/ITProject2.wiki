@@ -9,7 +9,7 @@ Client Meeting Minutes: https://docs.google.com/document/d/16TZ4wxbd6Z88G0miKJlS
 
 **Documentation**
 
-Updated SOW: https://docs.google.com/document/d/18Bg4m_49pzvubjc4lTsElpZ1yiJiiCSArcimqQww8Wo/edit?usp=sharing
+Signed SOW: https://drive.google.com/file/d/0B3-DrJqLBdvMV3B3ZUpSclQzbkE/view?usp=sharing
 
 **Research and Tutorials**
 
