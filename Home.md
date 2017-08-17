@@ -11,6 +11,11 @@ Client Meeting Minutes: https://docs.google.com/document/d/16TZ4wxbd6Z88G0miKJlS
 
 Signed SOW: https://drive.google.com/file/d/0B3-DrJqLBdvMV3B3ZUpSclQzbkE/view?usp=sharing
 
+**Draft Design Pieces**
+
+Basic Architecture Design:
+![](https://1drv.ms/i/s!Ahomt95rssmAigyYqkrOA5AZYmnd)
+
 **Research and Tutorials**
 
 Research Document: https://docs.google.com/document/d/1yGWFrp3b9YF1n4QsmKvyo5Q-tCr_2mW3O2iexAq0RUw/edit
