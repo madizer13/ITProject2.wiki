@@ -13,8 +13,7 @@ Signed SOW: https://drive.google.com/file/d/0B3-DrJqLBdvMV3B3ZUpSclQzbkE/view?us
 
 **Draft Design Pieces**
 
-Basic Architecture Design:
-![](https://1drv.ms/i/s!Ahomt95rssmAigyYqkrOA5AZYmnd)
+Basic Architecture Design: https://1drv.ms/i/s!Ahomt95rssmAigyYqkrOA5AZYmnd
 
 **Research and Tutorials**
 
