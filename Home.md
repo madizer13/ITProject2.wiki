@@ -23,7 +23,7 @@ GitFlow tutorial: https://www.atlassian.com/git/tutorials/comparing-workflows
 
 Link to a good example of wiki: https://github.com/lockefox/EVE-Prosper/wiki
 
-Username & Password for Gmail account and Apple ID
+**Username & Password for Gmail account and Apple ID**
 
 Username: 34squadron@gmail.com
 Password: 34Squ@dron
