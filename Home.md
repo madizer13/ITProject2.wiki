@@ -11,6 +11,8 @@ Client Meeting Minutes: https://docs.google.com/document/d/16TZ4wxbd6Z88G0miKJlS
 
 Signed SOW: https://drive.google.com/file/d/0B3-DrJqLBdvMV3B3ZUpSclQzbkE/view?usp=sharing
 
+Project Schedule: https://docs.google.com/document/d/12euAhIuXn1ksOYV0lP1rYzguadA2bY-BgHlS3Hj-5-I/edit?usp=sharing
+
 Gantt Chart - developed by loren: 
 
 ---> Initial: https://app.teamweek.com/#timeline/grid/261051/212272 (will need to request access)
