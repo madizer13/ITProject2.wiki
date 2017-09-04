@@ -9,3 +9,9 @@ Updated SOW: https://docs.google.com/document/d/18Bg4m_49pzvubjc4lTsElpZ1yiJiiCS
 **Miscellaneous Links**
 
 Questions for Client: https://docs.google.com/document/d/1jH-B1CRuFx6LQWTRE_Twi_iHFRdpWG1B5RSrjGZnI0M/edit?usp=sharing
+
+Gantt Chart - developed by loren: 
+
+---> Initial: https://app.teamweek.com/#timeline/grid/261051/212272 (will need to request access)
+
+---> Excel: https://docs.google.com/spreadsheets/d/1EnH5fZrM-37os5KEgmdgOsWcJD7Hd1Vn4020AALBxWs/edit?usp=sharing (tempate only allows for 10 entries, currently fixing issue)
