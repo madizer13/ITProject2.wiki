@@ -13,11 +13,7 @@ Signed SOW: https://drive.google.com/file/d/0B3-DrJqLBdvMV3B3ZUpSclQzbkE/view?us
 
 Project Schedule: https://docs.google.com/document/d/12euAhIuXn1ksOYV0lP1rYzguadA2bY-BgHlS3Hj-5-I/edit?usp=sharing
 
-Gantt Chart - developed by loren: 
-
----> Initial: https://app.teamweek.com/#timeline/grid/261051/212272 (will need to request access)
-
----> Excel: https://docs.google.com/spreadsheets/d/1EnH5fZrM-37os5KEgmdgOsWcJD7Hd1Vn4020AALBxWs/edit?usp=sharing (tempate only allows for 10 entries, currently fixing issue)
+Gantt Chart: https://docs.google.com/spreadsheets/d/1SfOgWrhfGRtv-QzWNlO-ptYCGYTfIdxdL0JdIIl09q4/edit?usp=sharing
 
 **Draft Design Pieces**
 
