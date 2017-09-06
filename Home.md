@@ -15,6 +15,8 @@ Project Schedule: https://docs.google.com/document/d/12euAhIuXn1ksOYV0lP1rYzguad
 
 Gantt Chart: https://docs.google.com/spreadsheets/d/1SfOgWrhfGRtv-QzWNlO-ptYCGYTfIdxdL0JdIIl09q4/edit?usp=sharing
 
+Risk Matrix: https://docs.google.com/document/d/18MoNGFwjxZdfpr5WW3kKf4YSAqcatwLlJaOXy5g_dlo/edit?usp=sharing
+
 **Draft Design Pieces**
 
 Basic Architecture Design: https://1drv.ms/i/s!Ahomt95rssmAigyYqkrOA5AZYmnd
