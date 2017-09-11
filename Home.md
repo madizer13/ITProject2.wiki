@@ -23,6 +23,6 @@ Basic Architecture Design: https://1drv.ms/i/s!Ahomt95rssmAigyYqkrOA5AZYmnd
 
 **Research and Tutorials**
 
-Research Document: https://docs.google.com/document/d/1yGWFrp3b9YF1n4QsmKvyo5Q-tCr_2mW3O2iexAq0RUw/edit
+Research and Decision Document: https://docs.google.com/document/d/1yGWFrp3b9YF1n4QsmKvyo5Q-tCr_2mW3O2iexAq0RUw/edit
 
 GitFlow tutorial: https://www.atlassian.com/git/tutorials/comparing-workflows
