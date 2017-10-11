@@ -17,6 +17,8 @@ Gantt Chart: https://docs.google.com/spreadsheets/d/1SfOgWrhfGRtv-QzWNlO-ptYCGYT
 
 Risk Matrix: https://docs.google.com/document/d/18MoNGFwjxZdfpr5WW3kKf4YSAqcatwLlJaOXy5g_dlo/edit?usp=sharing
 
+FUNCIONAL SPEC: https://docs.google.com/document/d/1c8jDonPQ4EjWgf1zLqBaPEUmvwFwF1Di5XqoQMKa0mo/edit
+
 **Draft Design Pieces**
 
 Basic Architecture Design: https://1drv.ms/i/s!Ahomt95rssmAigyYqkrOA5AZYmnd
