@@ -13,7 +13,7 @@ Signed SOW: https://drive.google.com/file/d/0B3-DrJqLBdvMV3B3ZUpSclQzbkE/view?us
 
 Project Schedule: https://docs.google.com/document/d/12euAhIuXn1ksOYV0lP1rYzguadA2bY-BgHlS3Hj-5-I/edit?usp=sharing
 
-Gantt Chart: https://docs.google.com/spreadsheets/d/1SfOgWrhfGRtv-QzWNlO-ptYCGYTfIdxdL0JdIIl09q4/edit?usp=sharing
+Gantt Chart: https://docs.google.com/spreadsheets/d/10WtYwNd-e40_wWBqh021hAI8NTkRHw7fqmO6--RLGjo/edit?usp=sharing
 
 Risk Matrix: https://docs.google.com/document/d/18MoNGFwjxZdfpr5WW3kKf4YSAqcatwLlJaOXy5g_dlo/edit?usp=sharing
 
