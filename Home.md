@@ -17,7 +17,7 @@ Gantt Chart: https://docs.google.com/spreadsheets/d/10WtYwNd-e40_wWBqh021hAI8NTk
 
 Risk Matrix: https://docs.google.com/document/d/18MoNGFwjxZdfpr5WW3kKf4YSAqcatwLlJaOXy5g_dlo/edit?usp=sharing
 
-FUnctional Specification, completed by OCDT Molloy: https://drive.google.com/file/d/0Bzh5Ps3pKlbwd3BxUnFQcW56Umc/view?usp=sharing
+Functional Specification, completed by OCDT Molloy: https://drive.google.com/file/d/0Bzh5Ps3pKlbwd3BxUnFQcW56Umc/view?usp=sharing
 
 User Guide: https://docs.google.com/document/d/18egk-1jiOtImndk1TotBClHto8pUXpRKHeh90JhEDTI/edit?usp=sharing
 
